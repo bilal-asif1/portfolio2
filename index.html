@@ -52,9 +52,6 @@
     <div class="container">
       <nav class="navbar" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
-          <div class="nav-logo">
-            <a href="#home" class="logo" aria-label="Bilal Asif - Home">Bilal Asif</a>
-          </div>
           <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -63,14 +60,14 @@
             <li><a href="#contact">Contact</a></li>
           </ul>
           <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+              <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+              <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+            </button>
             <button class="nav-toggle-btn" aria-label="Toggle navigation menu" data-nav-toggle-btn aria-expanded="false">
               <span class="hamburger-line"></span>
               <span class="hamburger-line"></span>
               <span class="hamburger-line"></span>
-            </button>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
-              <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
-              <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
             </button>
             <a href="./assets/images/profile/CV.pdf" download="Bilal_Asif_CV.pdf" class="btn btn-primary btn-cv hidden lg:inline-block" aria-label="Download CV">
               <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
