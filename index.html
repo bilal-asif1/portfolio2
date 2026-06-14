@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="UTF-8">
@@ -26,6 +26,9 @@
   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
   <!-- Preload critical resources -->
   <link rel="preload" href="./assets/images/profile/dp.jpeg" as="image">
   <link rel="preload" href="./assets/css/style.css" as="style">
@@ -33,46 +36,47 @@
 
 <body id="top">
 
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loader-content">
+      <div class="loader-circle">
+        <div class="loader-circle-inner"></div>
+      </div>
+      <div class="loader-text">BA</div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content" id="mainContent">
   <header class="header" data-header role="banner">
     <div class="container">
       <nav class="navbar" role="navigation" aria-label="Main navigation">
-        <a href="#home" class="logo" aria-label="Bilal Asif - Home">
-        </a>
-
-        <button class="nav-toggle-btn" aria-label="Toggle navigation menu" data-nav-toggle-btn aria-expanded="false">
-          <span class="hamburger">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-          </span>
-        </button>
-
-        <div class="navbar-menu">
-          <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle mobile menu">
-            <ion-icon name="menu-outline"></ion-icon>
-          </button>
-          <ul class="navbar-list" role="menubar">
-            <li role="none">
-              <a href="#home" class="navbar-link" data-nav-link role="menuitem" aria-current="page">Home</a>
-            </li>
-            <li role="none">
-              <a href="#about" class="navbar-link" data-nav-link role="menuitem">About</a>
-            </li>
-            <li role="none">
-              <a href="#portfolio" class="navbar-link" data-nav-link role="menuitem">Portfolio</a>
-            </li>
-            <li role="none">
-              <a href="#skills" class="navbar-link" data-nav-link role="menuitem">Skills</a>
-            </li>
-            <li role="none">
-              <a href="#contact" class="navbar-link" data-nav-link role="menuitem">Contact</a>
-            </li>
-            <li role="none" class="navbar-cta">
-              <a href="./assets/images/profile/CV.pdf" download="Bilal_Asif_CV.pdf" class="btn btn-primary btn-cv hidden lg:inline-block" aria-label="Download CV">
-                <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
-                <span>Download Resume</span>
-              </a>
-            </li>
+        <div class="nav-container">
+          <div class="nav-logo">
+            <a href="#home" class="logo" aria-label="Bilal Asif - Home">Bilal Asif</a>
+          </div>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
+          <div class="nav-right">
+            <button class="nav-toggle-btn" aria-label="Toggle navigation menu" data-nav-toggle-btn aria-expanded="false">
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+            </button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+              <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
+              <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
+            </button>
+            <a href="./assets/images/profile/CV.pdf" download="Bilal_Asif_CV.pdf" class="btn btn-primary btn-cv hidden lg:inline-block" aria-label="Download CV">
+              <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+              <span>Download Resume</span>
+            </a>
+          </div>
         </div>
       </nav>
     </div>
@@ -97,7 +101,7 @@
               <h1 class="hero-title">
                 <span class="name-text">Bilal Asif</span>
                 <span class="title-text">
-                  <span class="typing-text" data-typing="Full Stack Developer,AI Integration Specialist,Web Developer,Backend Engineer"></span>
+                  <span class="typing-text" data-typing="Full Stack Developer,AI Integration Specialist,React Developer"></span>
                 </span>
               </h1>
 
@@ -109,28 +113,28 @@
 
               <div class="hero-stats">
                 <div class="stat-item">
-                  <div class="stat-number">10+</div>
+                  <div class="stat-number" data-target="10">0+</div>
                   <div class="stat-label">Projects Completed</div>
                 </div>
                 <div class="stat-item">
-                  <div class="stat-number">2+</div>
+                  <div class="stat-number" data-target="2">0+</div>
                   <div class="stat-label">Years Experience</div>
                 </div>
                 <div class="stat-item">
-                  <div class="stat-number">5+</div>
+                  <div class="stat-number" data-target="15">0+</div>
                   <div class="stat-label">Technologies</div>
                 </div>
               </div>
 
               <div class="hero-social">
                 <a href="mailto:bilalasif921@gmail.com" class="social-link" aria-label="Email" title="Email">
-                  <ion-icon name="mail"></ion-icon>
+                  <i class="fas fa-envelope"></i>
                 </a>
                 <a href="https://www.linkedin.com/in/muhammad-bilal-bb1496307/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="LinkedIn">
-                  <ion-icon name="logo-linkedin"></ion-icon>
+                  <i class="fab fa-linkedin"></i>
                 </a>
                 <a href="https://github.com/bilal-asif1" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" title="GitHub">
-                  <ion-icon name="logo-github"></ion-icon>
+                  <i class="fab fa-github"></i>
                 </a>
               </div>
 
@@ -537,6 +541,7 @@
                 Tools & Database
               </h3>
               <div class="skill-items">
+                
                 <div class="skill-item">
                   <div class="skill-info">
                     <span class="skill-name">MongoDB</span>
@@ -698,6 +703,8 @@
   <button class="back-to-top" data-back-to-top aria-label="Back to top">
     <ion-icon name="arrow-up"></ion-icon>
   </button>
+
+  </div>
 
   <script src="./assets/js/script.js"></script>
 </body>
