@@ -197,6 +197,27 @@ The portfolio includes several animation types:
 - **Parallax Effects**: Background moves at different speeds
 
 ### Contact Form Integration
+The contact form uses EmailJS so it can send mail from a static site without your own backend.
+
+#### Configure EmailJS
+1. Create an EmailJS account.
+2. Add your email service in the EmailJS dashboard.
+3. Create a template that includes these variables:
+   - `from_name`
+   - `from_email`
+   - `reply_to`
+   - `message`
+   - `subject`
+   - `to_email`
+4. Set the template recipient to `bilalasif921@gmail.com` or map `to_email` to that address.
+5. Replace the EmailJS constants in `assets/js/script.js` if you use different IDs:
+   - `publicKey`
+   - `serviceId`
+   - `templateId`
+   - `recipientEmail`
+
+The form also includes a hidden honeypot field for basic spam protection.
+
 To make the contact form functional, replace the form handler in `script.js`:
 
 ```javascript

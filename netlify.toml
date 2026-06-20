@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/assets/images/profile/Bilal_Asif_Resume.pdf"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="Bilal_Asif_Resume.pdf"'
+
+[[headers]]
+  for = "/public/Bilal_Asif_Resume.pdf"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="Bilal_Asif_Resume.pdf"'

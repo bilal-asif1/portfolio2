@@ -5,703 +5,862 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bilal Asif - Full Stack Developer & AI Integration Specialist</title>
-  <meta name="description" content="Professional Full Stack Developer & AI Integration Specialist specializing in modern web technologies, AI solutions, and intelligent automation. Building scalable applications that transform businesses.">
-  <meta name="keywords" content="Full Stack Development, AI Integration, Web Development, JavaScript, React, Node.js, Machine Learning, Portfolio">
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script type="text/javascript">
-    (function(){
-        emailjs.init("nhXbTTeCUub9Wdney"); // EmailJS Public Key
-    })();
-  </script>
+  <title>Bilal Asif — Full Stack Developer & AI Specialist</title>
+  <meta name="description" content="Bilal Asif is a Full Stack Developer & AI Integration Specialist building scalable, high-performance web applications and intelligent solutions.">
+  <meta name="keywords" content="Full Stack Developer, AI Integration, React, Next.js, Node.js, JavaScript, TypeScript, Portfolio">
   <meta name="author" content="Bilal Asif">
+  <meta property="og:title" content="Bilal Asif — Full Stack Developer & AI Specialist">
+  <meta property="og:description" content="Full Stack Developer specializing in React, Next.js, Node.js, and AI Integration.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
   <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/css/style.css">
-  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Ionicons for icons -->
-  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome for social icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-  <!-- Preload critical resources -->
-  <link rel="preload" href="./assets/images/profile/dp.jpeg" as="image">
-  <link rel="preload" href="./assets/css/style.css" as="style">
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" async></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 
 <body id="top">
 
-  <!-- Loading Screen -->
-  <div class="loading-screen" id="loadingScreen">
-    <div class="loader-content">
-      <div class="loader-circle">
-        <div class="loader-circle-inner"></div>
-      </div>
-      <div class="loader-text">BA</div>
+  <!-- ==================== PRELOADER ==================== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-ring"></div>
+      <div class="preloader-ring preloader-ring--2"></div>
+      <span class="preloader-initials">BA</span>
     </div>
   </div>
 
-  <!-- Main Content -->
-  <div class="main-content" id="mainContent">
-  <header class="header" data-header role="banner">
+  <!-- ==================== CURSOR ==================== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header" role="banner">
     <div class="container">
       <nav class="navbar" role="navigation" aria-label="Main navigation">
-        <div class="nav-container">
-          <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#portfolio">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-          <div class="nav-right">
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
-              <ion-icon name="moon-outline" class="moon-icon"></ion-icon>
-              <ion-icon name="sunny-outline" class="sun-icon"></ion-icon>
-            </button>
-            <button class="nav-toggle-btn" aria-label="Toggle navigation menu" data-nav-toggle-btn aria-expanded="false">
-              <span class="hamburger-line"></span>
-              <span class="hamburger-line"></span>
-              <span class="hamburger-line"></span>
-            </button>
-            <a href="./assets/images/profile/CV.pdf" download="Bilal_Asif_CV.pdf" class="btn btn-primary btn-cv hidden lg:inline-block" aria-label="Download CV">
-              <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
-              <span>Download Resume</span>
-            </a>
-          </div>
+
+        <!-- Logo -->
+        <a href="#home" class="nav-logo" aria-label="Bilal Asif - Home">
+          <span class="logo-text">BA</span>
+          <span class="logo-dot"></span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav-links" id="navLinks" role="list">
+          <li><a href="#home" class="nav-link active" data-nav-link>Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav-link>About</a></li>
+          <li><a href="#skills" class="nav-link" data-nav-link>Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-nav-link>Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-nav-link>Contact</a></li>
+        </ul>
+
+        <!-- Nav Actions -->
+        <div class="nav-actions">
+          <button class="theme-btn" id="themeToggle" aria-label="Toggle dark/light theme">
+            <i class="fas fa-moon theme-icon theme-icon--moon"></i>
+            <i class="fas fa-sun theme-icon theme-icon--sun"></i>
+          </button>
+          <a href="./assets/images/profile/Bilal_Asif_Resume.pdf" download="Bilal_Asif_Resume.pdf" class="btn btn-outline nav-cv-btn" aria-label="Download Resume">
+            <i class="fas fa-download"></i>
+            <span>Resume</span>
+          </a>
+          <!-- Hamburger -->
+          <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
         </div>
+
       </nav>
     </div>
   </header>
 
+  <!-- ==================== MOBILE MENU ==================== -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav" role="navigation">
+      <ul class="mobile-nav-links" role="list">
+        <li><a href="#home" class="mobile-nav-link" data-mobile-link>Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-mobile-link>About</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-mobile-link>Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-mobile-link>Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-mobile-link>Contact</a></li>
+      </ul>
+      <div class="mobile-social">
+        <a href="mailto:bilalasif921@gmail.com" class="mobile-social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/bilal-asif1" target="_blank" rel="noopener noreferrer" class="mobile-social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/muhammad-bilal-bb1496307/" target="_blank" rel="noopener noreferrer" class="mobile-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <a href="./assets/images/profile/Bilal_Asif_Resume.pdf" download="Bilal_Asif_Resume.pdf" data-mobile-download class="btn btn-outline mobile-resume-btn" aria-label="Download Resume">
+        <i class="fas fa-download"></i>
+        <span>Download Resume</span>
+      </a>
+    </nav>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
   <main>
-    <article>
 
-      <section class="hero" id="home" role="banner">
-        <div class="hero-background">
-          <div class="hero-gradient"></div>
-          <div class="hero-particles"></div>
-        </div>
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home" role="banner">
+      <!-- Animated Background -->
+      <div class="hero-bg">
+        <div class="hero-glow hero-glow--1"></div>
+        <div class="hero-glow hero-glow--2"></div>
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+      </div>
 
-        <div class="container">
-          <div class="hero-content">
-            <div class="hero-text-content">
-              <div class="hero-greeting">
-                <span class="greeting-text">Hello, I'm</span>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text" data-aos="fade-up">
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              <span>Available for Work</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-greeting hero-reveal hero-reveal--greeting">Hello, I'm</span>
+              <span class="hero-name hero-reveal hero-reveal--name">Bilal Asif</span>
+              <span class="hero-role">
+                <span class="typing-wrapper hero-reveal hero-reveal--role">
+                  <span class="typing-text" id="typingText"></span>
+                  <span class="typing-cursor">|</span>
+                </span>
+              </span>
+            </h1>
+
+            <p class="hero-description">
+              A passionate Full Stack Developer crafting exceptional digital experiences.
+              I specialize in building scalable web applications with modern technologies
+              and integrating AI-powered solutions that drive real business impact.
+            </p>
+
+            <!-- Stats -->
+            <div class="hero-stats">
+              <div class="stat-card">
+                <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Clients Served</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat-card">
+                <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+                <span class="stat-label">Projects Built</span>
+              </div>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">
+                <span>Let's Talk</span>
+                <i class="fas fa-arrow-right"></i>
+              </a>
+              <a href="#projects" class="btn btn-ghost">
+                <span>View Work</span>
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="hero-social">
+              <a href="mailto:bilalasif921@gmail.com" class="hero-social-link" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+              <a href="https://github.com/bilal-asif1" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/muhammad-bilal-bb1496307/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual -->
+          <div class="hero-visual" data-aos="fade-left">
+            <div class="hero-image-wrap">
+              <div class="hero-image-ring"></div>
+              <div class="hero-image-ring hero-image-ring--2"></div>
+              <div class="hero-image-container">
+                <img src="./assets/images/profile/dp.jpeg" alt="Bilal Asif - Full Stack Developer" class="hero-image" width="350" height="350" loading="eager">
               </div>
 
-              <h1 class="hero-title">
-                <span class="name-text">Bilal Asif</span>
-                <span class="title-text">
-                  <span class="typing-text" data-typing="Full Stack Developer,AI Integration Specialist,React Developer"></span>
-                </span>
-              </h1>
+              <!-- Floating Tech Badges -->
+              <div class="tech-badge tech-badge--1">
+                <i class="fab fa-react"></i>
+                <span>React</span>
+              </div>
+              <div class="tech-badge tech-badge--2">
+                <i class="fab fa-node-js"></i>
+                <span>Node.js</span>
+              </div>
+              <div class="tech-badge tech-badge--3">
+                <i class="fas fa-brain"></i>
+                <span>AI/ML</span>
+              </div>
+              <div class="tech-badge tech-badge--4">
+                <i class="fab fa-js-square"></i>
+                <span>TypeScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
 
-              <p class="hero-description">
-                Hi, I'm Bilal Asif — a passionate Full Stack Developer specializing in modern web technologies and AI integration. 
-                I build scalable, high-performance web applications and intelligent solutions that help businesses 
-                automate processes and improve user experiences.
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <span>Scroll down</span>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section about" id="about" role="region" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header about-heading" data-aos="fade-up">
+          <h2 id="about-title" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-bio" data-aos="fade-up">
+          <p class="bio">
+            I'm Bilal Asif, a passionate Full Stack Developer with 2+ years
+            of experience building scalable digital solutions. Specializing in
+            modern web technologies and AI integration, I create applications
+            that are both powerful and user-friendly. Driven by curiosity and
+            a commitment to excellence, I transform ideas into impactful results.
+          </p>
+        </div>
+
+        <div class="about-divider" aria-hidden="true"></div>
+
+        <div class="about-items" data-aos="fade-up">
+          <div class="about-item">
+            <h3>
+              <span class="about-item-icon"><i class="fas fa-graduation-cap"></i></span>
+              <span>Education</span>
+            </h3>
+            <p>
+              <span class="about-item-primary">BS Software Engineering</span>
+              <span class="about-item-secondary">University of Agriculture Faisalabad</span>
+            </p>
+          </div>
+          <div class="about-item">
+            <h3>
+              <span class="about-item-icon"><i class="fas fa-briefcase"></i></span>
+              <span>Experience</span>
+            </h3>
+            <p>
+              <span class="about-item-primary">2+ Years Full Stack Dev</span>
+              <span class="about-item-secondary">&amp; AI Integration</span>
+            </p>
+          </div>
+          <div class="about-item">
+            <h3>
+              <span class="about-item-icon"><i class="fas fa-bullseye"></i></span>
+              <span>Specialization</span>
+            </h3>
+            <p>
+              <span class="about-item-primary">Web Dev | AI | Cloud</span>
+              <span class="about-item-secondary">Product-focused digital solutions</span>
+            </p>
+          </div>
+          <div class="about-item">
+            <h3>
+              <span class="about-item-icon"><i class="fas fa-map-marker-alt"></i></span>
+              <span>Location</span>
+            </h3>
+            <p>
+              <span class="about-item-primary">Faisalabad, Pakistan</span>
+              <span class="about-item-secondary">(Open to Remote)</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="section skills-section" id="skills" role="region" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">My Expertise</span>
+          <h2 id="skills-title" class="section-title">
+            Technical Skills That <span class="gradient-text">Drive Innovation</span>
+          </h2>
+        </div>
+
+        <div class="skills-grid skills-carousel">
+          <!-- Frontend -->
+          <div class="skill-category-card skill-slide" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <h3>Frontend Development</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-pct">95%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">TypeScript</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">React.js</span>
+                  <span class="skill-pct">92%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="92%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Next.js</span>
+                  <span class="skill-pct">88%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Tailwind CSS</span>
+                  <span class="skill-pct">93%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="93%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-category-card skill-slide" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-server"></i>
+              </div>
+              <h3>Backend Development</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Node.js</span>
+                  <span class="skill-pct">91%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="91%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Express.js</span>
+                  <span class="skill-pct">89%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="89%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">REST APIs</span>
+                  <span class="skill-pct">94%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="94%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">GraphQL</span>
+                  <span class="skill-pct">85%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="85%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI/ML -->
+          <div class="skill-category-card skill-slide" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-brain"></i>
+              </div>
+              <h3>AI &amp; Machine Learning</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">AI Integration</span>
+                  <span class="skill-pct">87%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="87%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Machine Learning</span>
+                  <span class="skill-pct">82%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="82%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Python</span>
+                  <span class="skill-pct">86%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="86%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">TensorFlow</span>
+                  <span class="skill-pct">78%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="78%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-category-card skill-slide" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-category-header">
+              <div class="skill-category-icon">
+                <i class="fas fa-tools"></i>
+              </div>
+              <h3>Tools &amp; Databases</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">MongoDB</span>
+                  <span class="skill-pct">90%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">PostgreSQL</span>
+                  <span class="skill-pct">88%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Git &amp; GitHub</span>
+                  <span class="skill-pct">95%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta">
+                  <span class="skill-name">Docker</span>
+                  <span class="skill-pct">84%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" data-width="84%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-carousel-meta" aria-hidden="true">
+          <p class="skills-carousel-hint">
+            <i class="fas fa-hand-pointer"></i>
+            <span>Swipe to explore skills</span>
+          </p>
+          <div class="skills-carousel-dots" id="skillsCarouselDots"></div>
+        </div>
+
+        <!-- Tech Stack Logos -->
+        <div class="tech-stack" data-aos="fade-up">
+          <p class="tech-stack-label">Tech Stack</p>
+          <div class="tech-stack-marquee">
+            <div class="marquee-track">
+              <span class="tech-chip"><i class="fab fa-react"></i> React</span>
+              <span class="tech-chip"><i class="fab fa-node-js"></i> Node.js</span>
+              <span class="tech-chip"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="tech-chip"><i class="fab fa-python"></i> Python</span>
+              <span class="tech-chip"><i class="fab fa-git-alt"></i> Git</span>
+              <span class="tech-chip"><i class="fab fa-docker"></i> Docker</span>
+              <span class="tech-chip"><i class="fas fa-database"></i> MongoDB</span>
+              <span class="tech-chip"><i class="fas fa-fire"></i> Next.js</span>
+              <span class="tech-chip"><i class="fas fa-brain"></i> TensorFlow</span>
+              <span class="tech-chip"><i class="fas fa-code-branch"></i> GraphQL</span>
+              <!-- Duplicate for seamless loop -->
+              <span class="tech-chip"><i class="fab fa-react"></i> React</span>
+              <span class="tech-chip"><i class="fab fa-node-js"></i> Node.js</span>
+              <span class="tech-chip"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="tech-chip"><i class="fab fa-python"></i> Python</span>
+              <span class="tech-chip"><i class="fab fa-git-alt"></i> Git</span>
+              <span class="tech-chip"><i class="fab fa-docker"></i> Docker</span>
+              <span class="tech-chip"><i class="fas fa-database"></i> MongoDB</span>
+              <span class="tech-chip"><i class="fas fa-fire"></i> Next.js</span>
+              <span class="tech-chip"><i class="fas fa-brain"></i> TensorFlow</span>
+              <span class="tech-chip"><i class="fas fa-code-branch"></i> GraphQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="section projects-section" id="projects" role="region" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 id="projects-title" class="section-title">
+            Projects That <span class="gradient-text">Showcase My Craft</span>
+          </h2>
+          <p class="section-subtitle-text">A curated selection of my recent work — from full-stack platforms to AI-powered applications.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="project-image-wrap">
+              <img src="./assets/images/profile/placementt.png" alt="Placement Portal - Campus Recruitment Platform" class="project-image" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-content">
+                  <a href="https://github.com/bilal-asif1/placement-portal" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="View on GitHub">
+                    <i class="fab fa-github"></i>
+                    <span>View Code</span>
+                  </a>
+                </div>
+              </div>
+              <div class="project-featured-badge">Featured</div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">Full Stack App</div>
+              <h3 class="project-title">Placement Portal</h3>
+              <p class="project-description">
+                A comprehensive campus recruitment platform connecting students, administrators, and companies. Features include profile management, job applications, real-time tracking, and smart matching algorithms.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/bilal-asif1/placement-portal" target="_blank" rel="noopener noreferrer" class="project-github-link">
+                  <i class="fab fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="project-image-wrap">
+              <img src="./assets/images/profile/gymm.png" alt="GymFlow - Fitness Management Platform" class="project-image" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-content">
+                  <a href="https://github.com/bilal-asif1/GYM-web" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="View on GitHub">
+                    <i class="fab fa-github"></i>
+                    <span>View Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">Web Application</div>
+              <h3 class="project-title">GymFlow</h3>
+              <p class="project-description">
+                Modern fitness management platform for gym management and member engagement. Allows users to explore workout programs, manage memberships, and schedule training sessions with a sleek UI.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">MongoDB</span>
+                <span class="tech-tag">Tailwind</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/bilal-asif1/GYM-web" target="_blank" rel="noopener noreferrer" class="project-github-link">
+                  <i class="fab fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-image-wrap">
+              <img src="./assets/images/profile/vsd pic.png" alt="VSD Network - Creator Economy Platform" class="project-image" loading="lazy">
+              <div class="project-overlay">
+                <div class="project-overlay-content">
+                  <a href="https://github.com/bilal-asif1/vsd-nextjs-app" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="View on GitHub">
+                    <i class="fab fa-github"></i>
+                    <span>View Code</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-category">Creator Platform</div>
+              <h3 class="project-title">VSD Network</h3>
+              <p class="project-description">
+                Revolutionary platform for the creator economy with cryptocurrency integration, enabling secure digital transactions and content monetization. Features decentralized social networking for creators.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-tag">Next.js</span>
+                <span class="tech-tag">Firebase</span>
+                <span class="tech-tag">TypeScript</span>
+              </div>
+              <div class="project-footer">
+                <a href="https://github.com/bilal-asif1/vsd-nextjs-app" target="_blank" rel="noopener noreferrer" class="project-github-link">
+                  <i class="fab fa-github"></i>
+                  <span>GitHub</span>
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-carousel-meta" aria-hidden="true">
+          <p class="projects-carousel-hint">
+            <i class="fas fa-hand-pointer"></i>
+            <span>Swipe to explore projects</span>
+          </p>
+          <div class="projects-carousel-dots" id="projectsCarouselDots"></div>
+        </div>
+
+        <div class="projects-cta" data-aos="fade-up">
+          <a href="https://github.com/bilal-asif1" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <i class="fab fa-github"></i>
+            <span>View All on GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section contact-section" id="contact" role="region" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 id="contact-title" class="section-title">
+            Let's Build Something <span class="gradient-text">Amazing Together</span>
+          </h2>
+          <p class="section-subtitle-text">Have a project in mind? I'd love to hear about it. Send me a message and let's make it happen.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info -->
+          <div class="contact-info-col" data-aos="fade-right">
+            <div class="contact-info-card">
+              <h3 class="contact-info-title">Let's Connect</h3>
+              <p class="contact-info-text">
+                I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
               </p>
 
-              <div class="hero-stats">
-                <div class="stat-item">
-                  <div class="stat-number" data-target="10">0+</div>
-                  <div class="stat-label">Projects Completed</div>
-                </div>
-                <div class="stat-item">
-                  <div class="stat-number" data-target="2">0+</div>
-                  <div class="stat-label">Years Experience</div>
-                </div>
-                <div class="stat-item">
-                  <div class="stat-number" data-target="15">0+</div>
-                  <div class="stat-label">Technologies</div>
-                </div>
-              </div>
-
-              <div class="hero-social">
-                <a href="mailto:bilalasif921@gmail.com" class="social-link" aria-label="Email" title="Email">
-                  <i class="fas fa-envelope"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/muhammad-bilal-bb1496307/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="LinkedIn">
-                  <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/bilal-asif1" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub" title="GitHub">
-                  <i class="fab fa-github"></i>
-                </a>
-              </div>
-
-              <div class="hero-actions">
-                <a href="#contact" class="btn btn-primary btn-cta">
-                  <span>Let's Connect</span>
-                  <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
-                </a>
-                <a href="./assets/images/profile/CV.pdf" download="Bilal_Asif_CV.pdf" class="btn btn-secondary hidden lg:inline-block">
-                  <span>Download Resume</span>
-                  <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
-                </a>
-              </div>
-            </div>
-
-            <div class="hero-visual hidden lg:block">
-              <div class="hero-image-container">
-                <div class="image-wrapper">
-                  <img src="./assets/images/profile/dp.jpeg" 
-                       width="280" 
-                       height="280" 
-                       loading="eager" 
-                       alt="Bilal Asif - Full Stack Developer & AI Integration Specialist" 
-                       class="hero-image">
-                  <div class="image-overlay"></div>
-                </div>
-
-                <div class="floating-elements">
-                  <div class="floating-element element-1">
-                    <ion-icon name="code-slash"></ion-icon>
-                    <span>JavaScript</span>
-                  </div>
-                  <div class="floating-element element-2">
-                    <ion-icon name="server"></ion-icon>
-                    <span>Node.js</span>
-                  </div>
-                  <div class="floating-element element-3">
-                    <ion-icon name="cloud"></ion-icon>
-                    <span>Cloud</span>
-                  </div>
-                  <div class="floating-element element-4">
-                    <ion-icon name="phone-portrait"></ion-icon>
-                    <span>Mobile</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section about" id="about" role="region" aria-labelledby="about-heading">
-        <div class="container">
-          <div class="about-content">
-            <div class="about-text">
-              <div class="section-header">
-                <span class="section-subtitle">About Me</span>
-                <h2 id="about-heading" class="section-title">
-                  Building Digital Solutions That 
-                  <span class="highlight-text">Transform Ideas Into Reality</span>
-                </h2>
-              </div>
-
-              <div class="about-description">
-                <p class="description-text">
-                  I'm Bilal Asif, a passionate Full Stack Developer with expertise in modern web technologies 
-                  and AI integration. My journey in software development has focused on building scalable, 
-                  high-performance applications that leverage cutting-edge technologies to solve real-world problems.
-                </p>
-
-                <p class="description-text">
-                  I specialize in Full Stack Web Development, working extensively with modern JavaScript frameworks, 
-                  robust backend development, and seamless API integrations. My passion for AI-powered solutions 
-                  drives me to create intelligent applications that automate processes and enhance user experiences. 
-                  I excel at transforming complex requirements into elegant, efficient code that delivers measurable business value.
-                </p>
-              </div>
-
-              <div class="about-highlights">
-                <div class="highlight-item">
-                  <div class="highlight-icon">
-                    <ion-icon name="school"></ion-icon>
-                  </div>
-                  <div class="highlight-content">
-                    <h3>Education</h3>
-                    <p>BS Software Engineering</p>
-                    <span class="highlight-detail">UAF (University of Agriculture Faisalabad)</span>
-                  </div>
-                </div>
-
-                <div class="highlight-item">
-                  <div class="highlight-icon">
-                    <ion-icon name="briefcase"></ion-icon>
-                  </div>
-                  <div class="highlight-content">
-                    <h3>Experience</h3>
-                    <p>Full Stack Developer & AI Specialist</p>
-                    <span class="highlight-detail">2+ years of professional development</span>
-                  </div>
-                </div>
-
-                <div class="highlight-item">
-                  <div class="highlight-icon">
-                    <ion-icon name="location"></ion-icon>
-                  </div>
-                  <div class="highlight-content">
-                    <h3>Location</h3>
-                    <p>Faisalabad, Pakistan</p>
-                    <span class="highlight-detail">Available for remote work worldwide</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="about-visual">
-              <div class="skills-preview">
-                <h3>Core Technologies</h3>
-                <div class="skill-tags">
-                  <span class="skill-tag">JavaScript</span>
-                  <span class="skill-tag">TypeScript</span>
-                  <span class="skill-tag">React.js</span>
-                  <span class="skill-tag">Next.js</span>
-                  <span class="skill-tag">Node.js</span>
-                  <span class="skill-tag">Express.js</span>
-                  <span class="skill-tag">MongoDB</span>
-                  <span class="skill-tag">REST APIs</span>
-                  <span class="skill-tag">AI Integration</span>
-                  <span class="skill-tag">Git & GitHub</span>
-                  <span class="skill-tag">Tailwind CSS</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="portfolio" class="section portfolio-section">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-subtitle">Portfolio</span>
-            <h2 id="portfolio-heading" class="section-title">
-              Recent Projects That 
-              <span class="highlight-text">Showcase My Expertise</span>
-            </h2>
-          </div>
-
-          <div class="portfolio-nav">
-            <button class="portfolio-nav-btn prev" id="prevBtn" aria-label="Previous project">
-              <ion-icon name="chevron-back"></ion-icon>
-            </button>
-            <button class="portfolio-nav-btn next" id="nextBtn" aria-label="Next project">
-              <ion-icon name="chevron-forward"></ion-icon>
-            </button>
-          </div>
-
-          <div class="portfolio-grid" id="portfolioGrid">
-            <article class="portfolio-card">
-              <div class="card-image">
-                <img src="./assets/images/profile/placementt.png" alt="Placement Portal Profile" loading="lazy">
-                <div class="card-overlay">
-                  <div class="card-links">
-                    <a href="https://github.com/bilal-asif1/placement-portal" target="_blank" rel="noopener noreferrer" class="card-link" aria-label="View GitHub repository">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <div class="card-content">
-                <h3 class="card-title">Placement Portal</h3>
-                <p class="card-description">
-                  Placement Portal is a full-stack web application connecting students, administrators, and companies for campus recruitment. It enables students to create profiles, apply for jobs, and track applications while administrators manage placements and companies post opportunities.
-                </p>
-                <div class="card-tech">
-                  <span class="tech-tag">Next.js</span>
-                  <span class="tech-tag">React</span>
-                  <span class="tech-tag">TypeScript</span>
-                  <span class="tech-tag">Node.js</span>
-                  <span class="tech-tag">MongoDB</span>
-                  <span class="tech-tag">Tailwind CSS</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="portfolio-card">
-              <div class="card-image">
-                <img src="./assets/images/profile/gymm.png" alt="GymFlow – Fitness Management Platform" loading="lazy">
-                <div class="card-overlay">
-                  <div class="card-links">
-                    <a href="https://github.com/bilal-asif1/GYM-web" target="_blank" rel="noopener noreferrer" class="card-link" aria-label="View GitHub repository">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <div class="card-content">
-                <h3 class="card-title">GymFlow – Fitness Management Platform</h3>
-                <p class="card-description">
-                  Modern fitness web application for gym management and member engagement. The platform allows users to explore workout programs, manage memberships, and schedule training sessions efficiently through a responsive and user-friendly interface.
-                </p>
-                <div class="card-tech">
-                  <span class="tech-tag">MongoDB</span>
-                  <span class="tech-tag">Express.js</span>
-                  <span class="tech-tag">React.js</span>
-                  <span class="tech-tag">Node.js</span>
-                  <span class="tech-tag">JavaScript</span>
-                  <span class="tech-tag">Tailwind CSS</span>
-                </div>
-              </div>
-            </article>
-
-            <article class="portfolio-card">
-              <div class="card-image">
-                <img src="./assets/images/profile/vsd pic.png" alt="VSD Network" loading="lazy">
-                <div class="card-overlay">
-                  <div class="card-links">
-                    <a href="https://github.com/bilal-asif1/vsd-nextjs-app" target="_blank" rel="noopener noreferrer" class="card-link" aria-label="View GitHub repository">
-                      <ion-icon name="logo-github"></ion-icon>
-                    </a>
-                  </div>
-                </div>
-              </div>
-              <div class="card-content">
-                <h3 class="card-title">VSD Network - The Currency for the Creator Economy</h3>
-                <p class="card-description">
-                  Revolutionary platform for creators with cryptocurrency integration, enabling secure digital transactions and content monetization. It supports decentralized social networking features, allowing creators to connect with their audience and build a sustainable creator economy.
-                </p>
-                <div class="card-tech">
-                  <span class="tech-tag">Next.js</span>
-                  <span class="tech-tag">Firebase</span>
-                  <span class="tech-tag">TypeScript</span>
-                  <span class="tech-tag">Tailwind CSS</span>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section skills" id="skills" role="region" aria-labelledby="skills-heading">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-subtitle">Skills</span>
-            <h2 id="skills-heading" class="section-title">
-              Technical Expertise That 
-              <span class="highlight-text">Drives Innovation</span>
-            </h2>
-          </div>
-
-          <div class="skills-slider-wrapper relative">
-            <!-- Left Button -->
-            <button class="skills-nav-btn skills-prev-btn" id="skillsPrevBtn" aria-label="Previous skills">
-              <ion-icon name="chevron-back"></ion-icon>
-            </button>
-
-            <!-- Skills Slider -->
-            <div class="skills-grid" id="skillsGrid">
-              <div class="skill-category">
-                <h3 class="category-title">
-                  <ion-icon name="code-slash"></ion-icon>
-                  Frontend Development
-                </h3>
-              <div class="skill-items">
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">JavaScript</span>
-                    <span class="skill-percentage">95%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="95%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">TypeScript</span>
-                    <span class="skill-percentage">90%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="90%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">React.js</span>
-                    <span class="skill-percentage">92%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="92%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Next.js</span>
-                    <span class="skill-percentage">88%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="88%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Tailwind CSS</span>
-                    <span class="skill-percentage">93%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="93%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <h3 class="category-title">
-                <ion-icon name="server"></ion-icon>
-                Backend Development
-              </h3>
-              <div class="skill-items">
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Node.js</span>
-                    <span class="skill-percentage">91%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="91%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Express.js</span>
-                    <span class="skill-percentage">89%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="89%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">REST APIs</span>
-                    <span class="skill-percentage">94%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="94%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">GraphQL</span>
-                    <span class="skill-percentage">85%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="85%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <h3 class="category-title">
-                <ion-icon name="brain"></ion-icon>
-                AI & Integration
-              </h3>
-              <div class="skill-items">
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">AI Integration</span>
-                    <span class="skill-percentage">87%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="87%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Machine Learning</span>
-                    <span class="skill-percentage">82%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="82%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Python</span>
-                    <span class="skill-percentage">86%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="86%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">TensorFlow</span>
-                    <span class="skill-percentage">78%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="78%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="skill-category">
-              <h3 class="category-title">
-                <ion-icon name="git-branch"></ion-icon>
-                Tools & Database
-              </h3>
-              <div class="skill-items">
-                
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">MongoDB</span>
-                    <span class="skill-percentage">90%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="90%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">PostgreSQL</span>
-                    <span class="skill-percentage">88%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="88%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Git & GitHub</span>
-                    <span class="skill-percentage">95%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="95%"></div>
-                  </div>
-                </div>
-                <div class="skill-item">
-                  <div class="skill-info">
-                    <span class="skill-name">Docker</span>
-                    <span class="skill-percentage">84%</span>
-                  </div>
-                  <div class="skill-progress">
-                    <div class="progress-bar" data-width="84%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Right Button -->
-          <button class="skills-nav-btn skills-next-btn" id="skillsNextBtn" aria-label="Next skills">
-            <ion-icon name="chevron-forward"></ion-icon>
-          </button>
-        </div>
-      </section>
-
-      <section class="section contact" id="contact" role="region" aria-labelledby="contact-heading">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-subtitle">Contact</span>
-            <h2 id="contact-heading" class="section-title">
-              Let's Build Something 
-              <span class="highlight-text">Amazing Together</span>
-            </h2>
-          </div>
-
-          <div class="contact-content">
-            <div class="contact-info">
-              <div class="contact-text">
-                <p>
-                  I'm always interested in hearing about new projects and opportunities. 
-                  Whether you have a question or just want to say hi, feel free to reach out!
-                </p>
-              </div>
-
               <div class="contact-methods">
-                <div class="contact-method">
-                  <div class="method-icon">
-                    <ion-icon name="mail"></ion-icon>
+                <a href="mailto:bilalasif921@gmail.com" class="contact-method">
+                  <div class="contact-method-icon">
+                    <i class="fas fa-envelope"></i>
                   </div>
-                  <div class="method-content">
-                    <a href="mailto:bilalasif921@gmail.com">bilalasif921@gmail.com</a>
+                  <div class="contact-method-content">
+                    <span class="contact-method-label">Email</span>
+                    <span class="contact-method-value">bilalasif921@gmail.com</span>
                   </div>
-                </div>
+                </a>
+
+                <a href="tel:+923043500045" class="contact-method" aria-label="Call +92 304 3500045">
+                  <div class="contact-method-icon">
+                    <i class="fas fa-phone"></i>
+                  </div>
+                  <div class="contact-method-content">
+                    <span class="contact-method-label">Phone Number</span>
+                    <span class="contact-method-value">+92 304 3500045</span>
+                  </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/muhammad-bilal-bb1496307/" target="_blank" rel="noopener noreferrer" class="contact-method">
+                  <div class="contact-method-icon">
+                    <i class="fab fa-linkedin"></i>
+                  </div>
+                  <div class="contact-method-content">
+                    <span class="contact-method-label">LinkedIn</span>
+                    <span class="contact-method-value">Muhammad Bilal</span>
+                  </div>
+                </a>
 
                 <div class="contact-method">
-                  <div class="method-icon">
-                    <ion-icon name="call"></ion-icon>
-                    <span class="fallback-icon">📞</span>
+                  <div class="contact-method-icon">
+                    <i class="fas fa-map-marker-alt"></i>
                   </div>
-                  <div class="method-content">
-                    <a href="tel:+923043500045">+92 304 3500045</a>
-                  </div>
-                </div>
-
-                <div class="contact-method">
-                  <div class="method-icon">
-                    <ion-icon name="location"></ion-icon>
-                  </div>
-                  <div class="method-content">
-                    <span>Faisalabad, Pakistan</span>
+                  <div class="contact-method-content">
+                    <span class="contact-method-label">Location</span>
+                    <span class="contact-method-value">Faisalabad, Pakistan</span>
                   </div>
                 </div>
               </div>
 
-              <div class="contact-social">
-                <h3>Connect With Me</h3>
-                <div class="social-links">
-                  <a href="https://www.linkedin.com/in/muhammad-bilal-bb1496307/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
-                    <ion-icon name="logo-linkedin"></ion-icon>
-                  </a>
-                  <a href="https://github.com/bilal-asif1" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
-                    <ion-icon name="logo-github"></ion-icon>
-                  </a>
-                  <a href="mailto:bilalasif921@gmail.com" class="social-link" aria-label="Email">
-                    <ion-icon name="mail"></ion-icon>
-                  </a>
-                </div>
+              <div class="contact-availability">
+                <div class="availability-indicator"></div>
+                <span>Available for freelance &amp; full-time opportunities</span>
               </div>
-            </div>
-
-            <div class="contact-form">
-              <form id="contactForm" class="form">
-                <div class="form-group">
-                  <label for="from_name" class="form-label">Full Name</label>
-                  <input type="text" id="from_name" name="from_name" class="form-input" required>
-                </div>
-                <div class="form-group">
-                  <label for="from_email" class="form-label">Email Address</label>
-                  <input type="email" id="from_email" name="from_email" class="form-input" required>
-                </div>
-                <div class="form-group">
-                  <label for="message" class="form-label">Message</label>
-                  <textarea id="message" name="message" class="form-input" rows="5" required></textarea>
-                </div>
-                <input type="hidden" name="to_email" value="bilalasif921@gmail.com">
-
-                <button type="submit" class="btn btn-primary btn-submit">
-                  <span>Send Message</span>
-                  <ion-icon name="send" aria-hidden="true"></ion-icon>
-                </button>
-              </form>
             </div>
           </div>
-        </div>
-      </section>
 
-    </article>
+          <!-- Contact Form -->
+          <div class="contact-form-col" data-aos="fade-left">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="from_name" class="form-label">Full Name <span class="required">*</span></label>
+                  <div class="form-input-wrap">
+                    <i class="fas fa-user form-input-icon"></i>
+                    <input type="text" id="from_name" name="from_name" class="form-input" placeholder="Your Full Name" required autocomplete="name">
+                  </div>
+                  <span class="form-error" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="from_email" class="form-label">Email Address <span class="required">*</span></label>
+                  <div class="form-input-wrap">
+                    <i class="fas fa-envelope form-input-icon"></i>
+                    <input type="email" id="from_email" name="from_email" class="form-input" placeholder="your@email.com" required autocomplete="email">
+                  </div>
+                  <span class="form-error" id="emailError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message <span class="required">*</span></label>
+                <div class="form-input-wrap form-textarea-wrap">
+                  <i class="fas fa-comment form-input-icon form-textarea-icon"></i>
+                  <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project or idea..." rows="6" required></textarea>
+                </div>
+                <span class="form-error" id="messageError"></span>
+              </div>
+
+              <div class="honeypot-field" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <input type="hidden" name="to_email" value="bilalasif921@gmail.com">
+
+              <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                <span class="btn-text">Send Message</span>
+                <i class="fas fa-paper-plane btn-icon"></i>
+                <div class="btn-loader" id="btnLoader">
+                  <div class="btn-spinner"></div>
+                </div>
+              </button>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="footer">
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" role="contentinfo">
     <div class="container">
-      <div class="footer-content">
-        <div class="footer-text">
-          <p>&copy; 2026 Bilal Asif. All rights reserved.</p>
-          <p>Crafted with <span class="heart"></span>❤</span> and lots of coffee</p>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo" aria-label="Bilal Asif home">
+            <span class="footer-logo-name">Bilal Asif</span>
+            <span class="footer-logo-subtitle">Building Modern Digital Experiences</span>
+          </a>
+          <p class="footer-tagline">Full Stack Developer &amp; AI Integration Specialist crafting clean, scalable digital experiences with modern web technologies.</p>
         </div>
-        <div class="footer-links">
-          <a href="#home" class="footer-link">Home</a>
-          <a href="#about" class="footer-link">About</a>
-          <a href="#portfolio" class="footer-link">Portfolio</a>
-          <a href="#contact" class="footer-link">Contact</a>
+
+        <nav class="footer-nav-col" aria-label="Footer navigation">
+          <ul class="footer-links" role="list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#skills" class="footer-link">Skills</a></li>
+            <li><a href="#projects" class="footer-link">Projects</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-social-col">
+          <h4 class="footer-col-title">Connect</h4>
+          <div class="footer-social" aria-label="Social links">
+            <a href="mailto:bilalasif921@gmail.com" class="footer-social-link" aria-label="Send Email" title="Send Email" data-tooltip="Send Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://github.com/bilal-asif1" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GitHub Profile" title="GitHub Profile">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/muhammad-bilal-bb1496307/" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn Profile" title="LinkedIn Profile">
+              <i class="fab fa-linkedin"></i>
+            </a>
+          </div>
         </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 <span>Bilal Asif</span>. All rights reserved.</p>
+        <p class="footer-made">Crafted with <span class="heart">&#10084;</span> &amp; lots of coffee &#9749;</p>
       </div>
     </div>
   </footer>
 
-  <button class="back-to-top" data-back-to-top aria-label="Back to top">
-    <ion-icon name="arrow-up"></ion-icon>
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
   </button>
 
-  </div>
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
 
   <script src="./assets/js/script.js"></script>
 </body>
